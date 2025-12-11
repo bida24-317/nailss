@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chose Nail Bar Flyer</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe6f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .flyer {
+            width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff4da6;
+            font-size: 40px;
+            margin-top: 15px;
+        }
+
+        .tagline {
+            font-size: 20px;
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        .promo {
+            background: #ff4da6;
+            color: white;
+            padding: 15px;
+            margin: 25px 0;
+            border-radius: 10px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .services {
+            text-align: left;
+            margin-top: 30px;
+            font-size: 18px;
+        }
+
+        .services li {
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            padding-right: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff85c2;
+            padding: 12px 25px;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 16px;
+            color: #666;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flyer">
+
+        <img src="https://i.imgur.com/n2QkE4e.jpeg" alt="Nail Image">
+
+        <h1>Chose Nail Bar</h1>
+        <p class="tagline">“Beauty at your fingertips.”</p>
+
+        <div class="promo">✨ 20% OFF — This Month Only! ✨</div>
+
+        <h2>Our Services</h2>
+
+        <ul class="services">
+            <li><span>💅 Gel Manicure</span> <span>P50</span></li>
+            <li><span>✨ Acrylic Nails</span> <span>P100</span></li>
+            <li><span>🌸 Nail Art & Designs</span> <span>P5</span></li>
+            <li><span>💎 Pedicures</span> <span>P50</span></li>
+        </ul>
+
+        <a class="btn" href="#">Book Appointment</a>
+
+        <div class="footer">
+            <p>📍 Gaborone | 💌 chosenailbar@example.com | 📞 +267 74264019</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
