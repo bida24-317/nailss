@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chose Nail Bar Flyer</title>
 
     <style>
@@ -29,6 +29,10 @@
             margin-top: 15px;
         }
 
+        h2 {
+            color: #ff4da6;
+        }
+
         .tagline {
             font-size: 20px;
             color: #777;
@@ -49,6 +53,8 @@
             text-align: left;
             margin-top: 30px;
             font-size: 18px;
+            padding: 0;
+            list-style: none;
         }
 
         .services li {
@@ -66,6 +72,7 @@
             border-radius: 10px;
             text-decoration: none;
             font-size: 18px;
+            margin-top: 20px;
         }
 
         .footer {
@@ -85,7 +92,7 @@
 
     <div class="flyer">
 
-        <img src="https://i.imgur.com/n2QkE4e.jpeg" alt="Nail Image">
+        <img src="https://i.imgur.com/n2QkE4e.jpeg" alt="Nails">
 
         <h1>Chose Nail Bar</h1>
         <p class="tagline">“Beauty at your fingertips.”</p>
@@ -95,16 +102,16 @@
         <h2>Our Services</h2>
 
         <ul class="services">
-            <li><span>💅 Gel Manicure</span> <span>P50</span></li>
-            <li><span>✨ Acrylic Nails</span> <span>P100</span></li>
-            <li><span>🌸 Nail Art & Designs</span> <span>P5</span></li>
-            <li><span>💎 Pedicures</span> <span>P50</span></li>
+            <li><span>💅 Gel Manicure</span> <span>P180</span></li>
+            <li><span>✨ Acrylic Nails</span> <span>P250</span></li>
+            <li><span>🌸 Nail Art & Designs</span> <span>P50–P150</span></li>
+            <li><span>💎 Pedicures</span> <span>P200</span></li>
         </ul>
 
         <a class="btn" href="#">Book Appointment</a>
 
         <div class="footer">
-            <p>📍 Gaborone | 💌 chosenailbar@example.com | 📞 +267 74264019</p>
+            <p>📍 Gaborone | 💌 chosenailbar@example.com | 📞 +267 71 234 567</p>
         </div>
 
     </div>
